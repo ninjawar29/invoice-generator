@@ -52,7 +52,7 @@ Source of truth: [spec.md](spec.md). The plan is split into phases, and each pha
    proxy.ts
    supabase/migrations/
    ```
-6. Add `.env.local.example` with `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`. Commit, push, connect the repo to Vercel, and set the prod env vars there.
+6. Add `.env.example` with `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` and `SUPABASE_SERVICE_ROLE_KEY`. Commit, push, connect the repo to Vercel, and set the prod env vars there.
 
 **Done when:** the empty app runs locally and is deployed on Vercel.
 
