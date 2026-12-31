@@ -12,7 +12,9 @@
     "test:watch": "vitest",
     "format": "prettier --write .",
     "e2e": "playwright test",
-    "test:db": "node supabase/tests/db.test.mjs"
+    "test:db": "node supabase/tests/db.test.mjs",
+    "db:types": "supabase gen types typescript --remote --schema public > src/lib/database.types.ts",
+    "db:push": "supabase db push"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.1.2",
