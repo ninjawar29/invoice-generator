@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
 
 export default function Home() {
@@ -9,8 +10,8 @@ export default function Home() {
       <p className="text-muted-foreground max-w-md">
         Create, track and download professional invoices. Built for freelancers.
       </p>
-      <Button size="lg" disabled>
-        Coming soon
+      <Button size="lg" asChild>
+        <Link href="/login">Get started</Link>
       </Button>
     </main>
   );
